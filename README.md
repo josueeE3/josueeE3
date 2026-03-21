@@ -3,7 +3,7 @@
 🎓 Estudiante de primer año de Informática en la UCA<br>
 💻 Apasionado por aprender nuevos softwares <br>
 📊 Actualmente me encuentro aprendiendo Backend y Análisis de Datos
-
+<br> <br>
  ## 👨‍💻 Tecnologías que estoy aprendiendo 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white) 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) 
@@ -14,7 +14,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-
+<br><br>
 ## 📚 Estudios 
 
 📌 Nivel de inglés: ███████████░░░░░░░░ 70%
